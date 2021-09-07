@@ -375,9 +375,9 @@ grp_::f_309();		// MoveSpriteEx
 ```
 
 ```
-push_dword(1);
-push_dword(0);
-grp_::f_368();	// unknown, used in BlurOffOn for instance
+push_dword(1);	// isblocking
+push_dword(0);	// time
+grp_::f_368();	// DisableBlur
 ```
 
 ```
@@ -424,4 +424,135 @@ sys_::f_126();	// SetValidityOfUserEffectSpeed
 push_base_offset(12);	// reference to a string list
 push_dword(2);		// number of choices
 slct::f_170();		// Select
+```
+
+```
+push_dword(1);			// isblocking
+push_dword(500);		// wait
+push_dword(0);			// unknown (unused by MG)
+push_dword(0);			// z
+push_dword(0);			// y
+push_dword(0);			// x
+push_string("01_14_00_通");	// texture
+push_dword(3);			// layer
+grp_::f_2c2();			// MoveBustshot
+```
+
+```
+push_dword(1000);	// unknown (unused by MG)
+push_dword(40000);	// unknown (unused by MG)
+msg_::f_157();		// SpringText (not implemented by MG)
+```
+
+```
+push_dword(0);	// unknown (unused by MG)
+push_dword(22);	// unknown (unused by MG)
+push_dword(0);	// unknown (unused by MG)
+msg_::f_14c();	// SetFontOfMessage (not implemented by MG)
+```
+
+```
+push_dword(1);	// isblocking
+push_dword(0);	// length
+push_dword(20);	// targetpower
+grp_::f_340();	// EnableHorizontalGradation
+```
+
+```
+push_dword(1);	// isblocking
+push_dword(0);	// time
+grp_::f_348();	// DisableGradation
+```
+
+```
+push_dword(1);	// isblocking
+grp_::f_38d();	// SetValidityOfFilmToFace
+```
+
+```
+push_dword(0);			// isblocking
+push_dword(2000);		// wait
+push_dword(30);			// priority
+push_dword(0);			// type
+push_dword(0);			// unknown (unused by MG)
+push_dword(0);			// unknown (unused by MG)
+push_dword(0);			// unknown (unused by MG)
+push_dword(0);			// oldz
+push_dword(0);			// oldy
+push_dword(0);			// oldx
+push_dword(0);			// move
+push_dword(0);			// z
+push_dword(0);			// y
+push_dword(0);			// x
+push_string("cut_filter02");    // texture
+push_dword(30);			// layer
+grp_::f_2c0();			// DrawBustshot
+```
+
+```
+push_dword(2000);		// wait
+push_dword(6);			// unknown (unused by MG)
+push_string("live_99_020");	// texture
+grp_::f_284();			// ChangeScene
+```
+
+```
+push_dword(0);	// channel
+snd_::f_1a3();	// WaitToFinishSEPlaying
+
+--> RETURN VALUE
+returns false is "IsSkipping" otherwise true then wait for the audio to finish
+<--
+```
+
+```
+push_dword(0);	// isblocking
+push_dword(6);	// loopcount
+push_dword(0);	// vector
+push_dword(0);	// attenuation
+push_dword(10);	// level
+push_dword(248);// speed
+push_dword(1);	// layer
+grp_::f_236();	// StartShakingOfBustshot
+```
+
+```
+push_dword(1);	// unknown (unused by MG) // my guess "isblocking"
+push_dword(0);	// unknown (unused by MG)
+push_dword(1);	// layer
+grp_::f_237();	// TerminateShakingOfBustshot
+```
+
+```
+push_dword(0);	// channel
+snd_::f_1a2();	// StopSE
+```
+
+```
+push_dword(0);			// isblocking
+push_dword(500);		// wait
+push_dword(2);			// priority
+push_dword(0);			// originx
+push_dword(0);			// z (yes, strange position)
+push_dword(0);			// olz
+push_dword(0);			// oldy
+push_dword(0);			// oldx
+push_dword(0);			// move
+push_dword(0);			// y
+push_dword(180);		// x
+push_dword(2);			// unknown (unused by MG)
+push_string("mask2101");	// mask
+push_string("m2_01_04_00_怒");	// texture
+push_dword(2);			// layer
+grp_::f_2ce();			// DrawBustshotWithFiltering
+```
+
+```
+push_dword(5);	// flag ID
+f_0e5();	// seems to be "get local flag"
+```
+
+```
+push_string("EyeCatch");// script name
+f_0f0();		// call script
 ```
