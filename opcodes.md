@@ -556,3 +556,26 @@ f_0e5();	// seems to be "get local flag"
 push_string("EyeCatch");// script name
 f_0f0();		// call script
 ```
+
+```
+push_dword(10);		// layer
+push_base_offset(2928);	// variable reference (a vector)
+grp_::f_320();		// GetPositionOfSprite
+```
+
+```
+sys_::f_119();	// unknown
+```
+
+```
+push_dword(2);		    // ?
+push_dword(100);	    // ?
+push_string("GameED90.mpg");// filename
+snd_::f_1bf();		    // PlayVideo?
+```
+
+```
+push_dword(1);	// value
+push_dword(2);	// flag id
+f_0e6();	// probably "set global flag"
+```
