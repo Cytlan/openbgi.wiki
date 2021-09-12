@@ -115,7 +115,7 @@ push_dword(0);	// channel
 snd_::f_1a3();	// WaitToFinishSEPlaying
 
 --> RETURN VALUE
-returns false is "IsSkipping" otherwise true then wait for the audio to finish
+returns false if "IsSkipping == true" otherwise true then wait for the audio to finish
 <--
 ```
 ```
