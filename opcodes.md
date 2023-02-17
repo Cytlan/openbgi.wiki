@@ -48,6 +48,10 @@ msg_::f_140();		// OutputLine
 2 = wait for input
 3 = continue after typing
 <--
+
+in Higurashi it's:
+OutputLine(speaker1, text1, speaker2, text2, mode)
+speaker1/text1 and speaker2/text2 allow for multiple languages.
 ```
 ```
 msg_::f_141();	// ClearMessage
@@ -72,7 +76,7 @@ push_base_offset(12);	// reference to a string list
 push_dword(2);		// number of choices
 slct::f_170();		// Select
 ```
-#SND opcodes
+# SND opcodes
 ```
 push_dword(2000);	    // fadeintime
 push_dword(100);	    // volume
